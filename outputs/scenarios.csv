@@ -1,0 +1,6 @@
+scenario,night_orders,stores,contribution_before_store,store_cost,night_profit,note
+A. Status quo,29343,16,1429287,2060800,-631513,Measured: half the users get free delivery
+B. End free delivery,27305,16,1692630,2060800,-368170,Everyone pays Rs25; volume falls to control-group rate (-6.9%)
+C. B + right-size stores (3/3/2/2),27305,10,1692630,1288000,404630,Assumes demand moves to the remaining stores (no loss)
+"C2. Same, but 20% of night demand lost",21844,10,1354104,1288000,66104,Stress test of the consolidation assumption
+D. Switch night off,0,0,0,0,0,Stops the loss; forgoes the night customers

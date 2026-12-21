@@ -1,0 +1,3 @@
+daypart,orders,net_revenue,rider_cost,packaging,night_store_cost,cm_per_order
+night,29343,3336582.0,1701894.0,205401.0,2060800.0,-21.52
+day,144383,20067265.0,5026270.0,1010681.0,0.0,97.17

@@ -1,0 +1,5 @@
+city,night_orders,night_stores,contrib_before_store,night_store_cost,cm_per_night_order
+Hyderabad,5061,4,251304.0,515200.0,-52.14
+Gurugram,5239,4,249820.0,515200.0,-50.65
+Mumbai,8973,4,430778.0,515200.0,-9.41
+Bengaluru,10070,4,497384.0,515200.0,-1.77
